@@ -1,0 +1,61 @@
+.navbar{
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+}
+a:hover{
+    background: radial-gradient(orange,white,green);
+}
+header h1{
+    color: rgb(221, 0, 255);
+}
+body{
+    background-image: url("https://ninjasfiles.s3.amazonaws.com/asset_0000000000002644_1709089520_download.jpg");
+    color: white;
+    background-color: aqua;
+    text-align: center;
+}
+.navbar{
+    text-decoration: underline;
+    color: aqua;
+    font-size: 50px;
+    margin: auto;
+    padding: 20px;
+    font-style: italic;
+}
+.book-store{
+    border: 2px solid darkcyan;
+    padding: 40px;
+    margin: 20px;
+    display: inline-block;
+    border-radius: 10px 10px;
+}
+.book-store:hover{
+    background-color: lavender;
+    color: black;
+    font-style: italic;
+    font-weight: bolder;
+}
+caption{
+    color: rgb(221, 0, 255);
+}
+table{
+    border-collapse: separate;
+    padding: 5px;
+    text-align: center;
+    width: 100%;
+    border: 2px solid lightpink;
+    margin: auto;
+}
+thead th{
+    color: bisque;
+    font-weight: bold;
+    background-color: lightpink;
+}
+tbody{
+    background-color: grey;
+}
